@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**mihr2313-sudo/mihr2313-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Elias! 👋
 
-Here are some ideas to get you started:
+### IT Student | Aspiring Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+## 🚀 About Me
+- 🎓 IT Student at Bahir Dar University
+- 💻 Interested in Web Development
+- 🎬 Passionate about Video Editing
+- 🌱 Currently learning HTML, CSS, JavaScript and PHP
+- 🎯 Building practical projects and improving my skills
+
+## 🛠️ Skills & Technologies
+- HTML
+- CSS
+- JavaScript
+- PHP
+- Git & GitHub
+
+## 📌 Current Goals
+- Build professional websites
+- Develop real-world projects
+- Improve my programming skills
+- Create a strong developer portfolio
+
+## 🤝 Connect With Me
+- GitHub: [My GitHub](https://github.com/mihr2313-sudo)
